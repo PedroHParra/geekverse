@@ -1,0 +1,315 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F8F5FC;
+    color: #2D2832;
+}
+
+header {
+    background: #2D183D;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span, footer span {
+    color: #A78BFA;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #A78BFA;
+}
+
+.banner {
+    min-height: 430px;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #21152D, #5B3F7D, #A78BFA);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.banner-texto {
+    max-width: 650px;
+}
+
+.etiqueta {
+    color: #A78BFA;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.banner h1 {
+    color: white;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.banner h1 span {
+    color: #D8C5FF;
+}
+
+.banner p {
+    color: white;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.botao {
+    display: inline-block;
+    background: #A78BFA;
+    color: #21152D;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.banner-numero {
+    font-size: 100px;
+    font-weight: bold;
+    color: #FFFFFF30;
+    text-align: center;
+    line-height: 0.9;
+}
+
+.banner-numero span {
+    color: #FFFFFF70;
+}
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.introducao {
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.introducao h2, .titulo-secao h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.introducao p, .titulo-secao p {
+    color: #696270;
+    line-height: 1.8;
+}
+
+.historia {
+    padding: 40px 0 80px;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    min-height: 280px;
+    border-top: 5px solid #A78BFA;
+    box-shadow: 0 4px 15px #30204012;
+    transition: 0.3s;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #30204025;
+}
+
+.ano {
+    color: #7E57C2;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.numero {
+    font-size: 45px;
+    font-weight: bold;
+    color: #A78BFA40;
+    margin: 12px 0;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #696270;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.cor1 { border-color: #C69C53; }
+.cor2 { border-color: #555555; }
+.cor3 { border-color: #607D9B; }
+.cor4 { border-color: #EC83B5; }
+.cor5 { border-color: #71966A; }
+.cor6 { border-color: #7C8795; }
+.cor7 { border-color: #A78BFA; }
+.cor8 { border-color: #EC83B5; }
+
+.destaque {
+    display: inline-block;
+    margin-top: 15px;
+    background: #EDE5FC;
+    color: #65449B;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.gta6 {
+    background: #2D183D;
+    color: white;
+    text-align: center;
+    padding: 65px 12%;
+    border-radius: 15px;
+    margin-bottom: 55px;
+}
+
+.gta6 h2 {
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.gta6 p {
+    color: #E5DCEC;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.gta6 a {
+    display: inline-block;
+    background: #A78BFA;
+    color: #21152D;
+    padding: 14px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.curiosidade {
+    background: #EEE6F8;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 75px;
+}
+
+.curiosidade h2 {
+    color: #5B3F7D;
+    margin-bottom: 12px;
+}
+
+.curiosidade p {
+    line-height: 1.8;
+    color: #696270;
+}
+
+footer {
+    background: #21152D;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #D1C6DB;
+    margin: 9px;
+    font-size: 14px;
+}
+
+@media (max-width: 950px) {
+    .grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .grade {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        padding: 55px 8%;
+    }
+
+    .banner h1 {
+        font-size: 38px;
+    }
+
+    .banner-numero {
+        display: none;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .introducao {
+        padding: 55px 0;
+    }
+}
